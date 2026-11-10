@@ -1,0 +1,23 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "turn_count": 0,
+  "game": 1,
+  "stats": {
+    "humans": 0,
+    "wired": 0,
+    "draws": 0
+  },
+  "last_moves": [],
+  "signals": [],
+  "signal_total": 0
+}

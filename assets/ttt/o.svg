@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<defs><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.35"/></pattern></defs>
+<rect width="120" height="120" rx="8" fill="#07020c"/>
+<circle cx="60" cy="60" r="30" fill="none" stroke="#ff1f3d" stroke-width="10"/>
+<circle cx="60" cy="60" r="30" fill="none" stroke="#00f0ff" stroke-width="10" opacity="0.5"><animate attributeName="cx" calcMode="discrete" dur="1.9s" repeatCount="indefinite" values="60;60;63;57;60"/></circle>
+<rect width="120" height="120" rx="8" fill="url(#s)"/>
+<rect x="1" y="1" width="118" height="118" rx="8" fill="none" stroke="#ff1f3d" stroke-opacity="0.7"/>
+</svg>

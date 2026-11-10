@@ -1,0 +1,59 @@
+name: The Wired
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: the-wired
+  cancel-in-progress: false
+
+jobs:
+  wired:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'ttt|') || startsWith(github.event.issue.title, 'signal|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Process
+        id: run
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          REPLY_FILE: ${{ runner.temp }}/reply.md
+          MODE: ${{ github.event_name == 'issues' && 'issue' || 'daily' }}
+        run: python .github/scripts/wired.py "$MODE" | tee -a "$GITHUB_OUTPUT"
+
+      - name: Commit
+        if: steps.run.outputs.ACTION == 'handled'
+        env:
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: |
+          git config user.name "the-wired[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md .github/wired/state.json
+          if git diff --cached --quiet; then exit 0; fi
+          if [ -n "$ISSUE_USER" ]; then git commit -m "wired: signal from @$ISSUE_USER"; else git commit -m "wired: daily transmission"; fi
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 3; done
+
+      - name: Reply and close
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPLY_FILE: ${{ runner.temp }}/reply.md
+        run: |
+          if [ -s "$REPLY_FILE" ]; then gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$REPLY_FILE"; fi
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"

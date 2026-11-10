@@ -1,238 +1,244 @@
-<h1 align="center">
-Hewwo, i'm Ferxas!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"></h1>
+<!--  ░▒▓ WIRED NODE :: FERXAS ▓▒░  present day, present time.  -->
 
- <img src="https://komarev.com/ghpvc/?username=ferxas&color=green" alt="Profile views" align='right'/> <a href="https://github.com/ferxas/ferxas/"> </a> 
+<a href="https://ferxas.is-a.dev"><img width="100%" alt="FERXAS — present day, present time" src="assets/header.svg" /></a>
+
+<div align="center">
+
+<a href="https://ferxas.is-a.dev"><img alt="Portfolio" src="https://img.shields.io/badge/ENTER_THE_WIRED-ferxas.is--a.dev-ff1f3d?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" /></a>
+<a href="mailto:ferxas321@protonmail.com"><img alt="Email" src="https://img.shields.io/badge/TRANSMIT-ferxas321@protonmail.com-9d4edd?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=000000" /></a>
+<a href="https://github.com/Ferxas?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Ferxas?label=CONNECTED_NODES&style=for-the-badge&logo=github&color=00f0ff&labelColor=000000" /></a>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=ferxas&label=SIGNALS_RECEIVED&color=7a0016&style=for-the-badge" />
+
+<br/><br/>
+
+<a href="#whoami"><img src="assets/nav/01.svg" alt="01 whoami" height="40" /></a>
+<a href="#arsenal"><img src="assets/nav/02.svg" alt="02 arsenal" height="40" /></a>
+<a href="#projects"><img src="assets/nav/03.svg" alt="03 projects" height="40" /></a>
+<a href="#play"><img src="assets/nav/04.svg" alt="04 play" height="40" /></a>
+<a href="#stats"><img src="assets/nav/05.svg" alt="05 stats" height="40" /></a>
+<a href="#signals"><img src="assets/nav/06.svg" alt="06 signals" height="40" /></a>
+
+</div>
+
 <br/>
 
-<p align="center">
-<!-- =============================== -->
-<!-- 🚀 WIRED NODE :: SYSTEM BOOT-UP -->
-<!-- =============================== -->
+<img width="100%" alt="ferxas@wired terminal" src="assets/terminal.svg" />
 
-<!-- HEADER :: ASCII ART (cyan neon) -->
-<!-- HEADER :: ASCII (safe) -->
+<!--TRANSMISSION:START-->
 <div align="center">
-  <a href="https://github.com/Ferxas/readme-typing-svg">
-    <img
-      alt="wired-header"
-      src="https://readme-typing-svg.herokuapp.com?multiline=true&repeat=false&font=JetBrains%20Mono&size=20&duration=2500&pause=1000&color=33CCFF&center=true&vCenter=true&width=1000&height=160&background=000000&lines=+++++--------------------------------------+;++++|++++WIRED+NODE++::++/dev/ai_core++++++|;+++++--------------------------------------+;++++[SYSTEM+BOOT]+INITIALIZING+...;++++========================================"
-    />
-  </a>
+
+<code>📻 TRANSMISSION #10354 · 2026-11-10</code>
+
+<b><i>“there is no off switch. there is only another layer.”</i></b>
+
+<sub>a new transmission arrives every day at 00:00 UTC</sub>
+
 </div>
+<!--TRANSMISSION:END-->
 
+<a id="whoami"></a>
+<img width="100%" alt="Layer 01: whoami" src="assets/layer-01.svg" />
 
----
-
-<!-- TERMINAL :: Linux-only commands, oh-my-posh style prompt, fast typing -->
-<!-- TERMINAL :: Expanded multiline, single-run, black bg, fast typing, Linux-only, synthetic system data -->
-<a href="https://github.com/Ferxas/readme-typing-svg">
-  <img
-    alt="wired-terminal-oneblock"
-    src="https://readme-typing-svg.herokuapp.com?multiline=true&repeat=false&font=JetBrains%20Mono&size=16&duration=420&pause=300&color=00FF7F&center=false&vCenter=true&width=1100&height=800&background=000000&lines=+ferxas@wired-node++~+;+main+%7C+GNU/Linux;------------------------------------------------------------;$+neofetch;OS:+Debian+GNU/Linux+12+(bookworm);Kernel:+Linux+6.8+x86_64;Uptime:+23h+17m;Shell:+zsh+5.9;Packages:+1834+(apt);$+ip+-br+a;lo+127.0.0.1;eth0+10.0.0.23/24+UP;$+df+-hT+%7C+grep+%5E/dev;/dev/nvme0n1p2+ext4+110G+used+890G+free;$+free+-h;Mem:+64G+used+22G+free+42G;$+top+-b+-n1+%7C+head+-n+3;load+avg:+0.42,0.37,0.31;$+node+-v;v22.5.0;$+go+version;go1.22.5+linux%2Famd64;$+php+-v;PHP+8.3.8+(cli);$+java+-version;OpenJDK+21;$+lua+-v;Lua+5.4.6;$+python3+-V;Python+3.12.4;$+rustc+--version;rustc+1.79.0;$+ufw+status;Status:+active+(allow+22,443,80);$+echo+%22wired+link:+established%22;wired+link:+established"
-  />
-</a>
-
-
----
-
-<!-- DIAGNOSTICS :: STATUS + ASCII BAR (amber warning) -->
-<div align="center">
-  <a href="https://github.com/Ferxas/readme-typing-svg">
-    <img
-      alt="wired-diagnostics"
-      src="https://readme-typing-svg.herokuapp.com?multiline=true&repeat=false&font=JetBrains%20Mono&size=18&duration=2400&pause=1000&color=FFC857&center=true&vCenter=true&width=1000&height=260&background=000000&lines=++++==================+HEALTH+CHECK+=================;++++[MOUNT]+/dev/ai_core+->+/opt/models+...+OK;++++[INIT]+ml-runtime+v1.8.3+...+READY;++++[LOAD]+nlp,cv,embeddings+...+DONE;++++[GPU]+accelerator:+AVAILABLE;++++[NET]+neural+handshake:+ESTABLISHED;++++-----------------------------------------------;++++::::+ASCII+SCAN+::::;++++############################################"
-    />
-  </a>
-</div>
-
----
-
-</p>
-
-<img align="left" src="https://media.tenor.com/nsPBw7uTuIcAAAAj/lain.gif" alt="Unfortunately I didn't find the author of the pic, feel to open a pull request if found" width="320" style="margin-top: 30px; margin-right: 15px;" />
-
-<hr>
-
-```
-ferxas321@protonmail.com
-=========================
-
-> I write code.  
-> I connect systems.  
-> I dissolve boundaries between hardware and thought.  
-
-───────────────────────────────  
-[ What I Do ]  
-───────────────────────────────  
-• Code Alchemist – Full Stack structures  
-• AI Explorer – Machines that reflect fragments of human logic  
-• Tinkerer – Vision machines, networks that breathe  
-
-───────────────────────────────  
-[ Tech Arsenal ]
-───▐█▓▒░ SIG//NAL░▒▓█▌───
-───────────────────────────────  
-• Languages: Python, JavaScript, Go  
-• Current Mission: Applications that change as you observe them  
-• Experience: From national frameworks to multinational systems  
-
-───────────────────────────────  
-[ Bonus Features ]  
-───────────────────────────────  
-• Neural networks: they reflect, but never fully  
-• Sound as signal: Rock, Lofi, Jazz, Jpop, Kpop  
-
-───────────────────────────────  
-Everything is connected.  
-The question is: *are you?*
-───────────────────────────────
-≡≡≡[ 0xΣ://CONNECTION_LOST// ]≡≡≡
-```
-<hr>
-
-
-## 🛠️ My Favorite Tools
-
-### 👨‍💻 Languages
-
-<p>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ahtml"><img alt="HTML" src="https://img.shields.io/badge/HTML%20-%23E34F26.svg?logo=html5&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Acss"><img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ajavascript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ajavascript"><img alt="NodeJS" src="https://img.shields.io/badge/Node.js%20-%2343853D.svg?logo=node.js&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Aphp"><img alt="PHP" src="https://img.shields.io/badge/PHP-%23777BB4.svg?logo=php&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ajava"><img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?logo=java&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Apython"><img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Asql"><img alt="SQL" src="https://img.shields.io/badge/SQL%20-%23025E8C.svg?logo=amazon-dynamodb&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Asql"><img alt="Bash" src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Asql"><img alt="Bash" src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white"></a>
-
-
-### 📚 Frameworks and Libraries
-
-<p>
-    <a href="#"><img alt="Keras" src="https://img.shields.io/badge/Keras%20-%23D00000.svg?logo=Keras&logoColor=white"></a>
-    <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/Numpy%20-%23013243.svg?logo=numpy&logoColor=white"></a>
-    <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas%20-%23150458.svg?logo=pandas&logoColor=white"></a>
-    <a href="#"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow%20-%23FF6F00.svg?logo=TensorFlow&logoColor=white"></a>
-    <a href="#"><img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>
-    <a href="#"><img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>
-    <a href="#"><img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/framework-092E20?style=for-the-badge&logo=framework&logoColor=white"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB"></a>
-    <a href="#"><img alt="framework" src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white"></a>
-
-    
-
-</p>
-
-### 🧪 Rest
-
-<p>
-
-<a href="#"><img alt="Insomnia" src="https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE"></a>
-<a href="#"><img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=whitea">
-
-
-
-</p>
-
-
-### 🗄️ Databases and Cloud Hosting
-
-<p>
-    <a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?logo=github&logoColor=white"></a>
-    <a href="#"><img alt="Heroku" src="https://img.shields.io/badge/Heroku%20-%23430098.svg?logo=heroku&logoColor=white"></a>
-    <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"></a>
-    <a href="#"><img alt="Firebase" src ="https://img.shields.io/badge/Firebase-%23316192.svg?logo=firebase&logoColor=white"></a>
-    <a href="#"><img alt="Microsoft Azure" src ="https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white"></a>
-</p>
-
-### 💻🛠️ Software and Tools
-
-<p>
-    <a href="#"><img alt="Adobe" src="https://img.shields.io/badge/Adobe%20-%23FF0000.svg?logo=adobe&logoColor=white"></a>
-    <a href="#"><img alt="Chrome" src="https://img.shields.io/badge/Chrome-3DDC84?logo=google-chrome&logoColor=white"></a>
-    <a href="#"><img alt="Colab" src="https://img.shields.io/badge/Colab-00b56a.svg?logo=google-colab&logoColor=white"></a>
-    <a href="#"><img alt="Codepen" src="https://img.shields.io/badge/Codepen-000000.svg?logo=codepen&logoColor=white"></a>
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?logo=git&logoColor=white"></a>
-    <a href="#"><img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets%20-%2334A853.svg?logo=google%20sheets&logoColor=white"></a>
-    <a href="#"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter%20-%23F37626.svg?logo=Jupyter&logoColor=white"></a>
-</p>
-
-### 👨🏽‍💻 Workspace
-<p>
-    <a href="#"><img alt="Macbook Air M1" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/VS%20Code%20Insiders-35b393.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/sublime_text-%23575757.svg?style=for-the-badge&logo=sublime-text&logoColor=important"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/VIM-%2311AB00.svg?style=for-the-badge&logo=vim&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/NetBeansIDE-1B6AC6.svg?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white"></a>
-    <a href="#"><img alt="Spotify" src="https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white"></a>
-    
-</p>
-
-### 🐧 Linux Distros
-<p>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/-Lubuntu-%230065C2?style=for-the-badge&logo=lubuntu&logoColor=white"></a>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white"></a>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"></a>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/-Zorin%20OS-%2310AAEB?style=for-the-badge&logo=zorin&logoColor=white"></a>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/-KUbuntu-%230079C1?style=for-the-badge&logo=kubuntu&logoColor=white"></a>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"></a>
-<a href="#"><img alt="I use arch, btw" src="https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge"></a>
-<a href="#"><img alt="Linux" src="https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=Linux%20Mint&logoColor=white"></a>
-
-
-
-
-
-</p>
-
-
-## GitHub Stats
-
-
-|                                                                     Ferxas's Stats                                                                     |
-|:------------------------------------------------------------------------------------------------------------------------------------------------------:
-| ![Vishal's github stats](https://github-readme-stats.vercel.app/api?username=ferxas&show_icons=true&theme=algolia)              | 
-| ![Vishal's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ferxas&theme=algolia)                    | 
-    
-  
-|                                                                                                      Ferxas's Stars                                                                                                       |                                                           Top Languages                                                           |      
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|
-| ![Github Stars](https://github-readme-stats.vercel.app/api?username=ferxas&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=algolia) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ferxas&langs_count=8&theme=algolia&layout=compact) |
-
-
-
-
-<table style="border: none">
-  <tr>
-  <td width="50%" valign="top">
-
-## Let's Work Together!
-
-If you have any questions about frontend or backend web development, feel free to <a href="mailto:ferxas321@protonmail.com">contact me through email</a>.
-
-You can hire me as a freelancer to deploy your projects on web.
-
-  </td>
-  <td width="50%" valign="top">
-
-## It's not perfect, isn't it?
-
-**<img alt="Feedback" src="https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg">**
-**<img alt="Feedback" src="https://iwakuraproductions.files.wordpress.com/2017/02/8.png">**
-
-  </td>
-  </tr>
+<table align="center">
+<tr>
+<td width="40%" align="center" valign="middle"><img src="https://media.tenor.com/nsPBw7uTuIcAAAAj/lain.gif" alt="lain" width="100%" /></td>
+<td width="60%" align="center" valign="middle"><img src="assets/navi.svg" alt="NAVI profile: ferxas, software engineer, full stack · ai · linux, online in the wired" width="100%" /></td>
+</tr>
 </table>
+
+<details>
+<summary><code>📟 man ferxas</code> &nbsp;<sub>(click to open the manual)</sub></summary>
+
+```man
+FERXAS(1)                     Wired Manual                     FERXAS(1)
+
+NAME
+       ferxas - software engineer, full stack, part-time ghost in the wired
+
+SYNOPSIS
+       ferxas [--build saas] [--ship web] [--rice linux] [--make games]
+
+DESCRIPTION
+       Builds products end to end: from the database schema to the pixel.
+       Runs AI on phones, POS systems on clouds and Minecraft on Docker.
+       Lives on Arch with Hyprland. Thinks in TypeScript, dreams in Python.
+
+OPTIONS
+       --build saas    multi-tenant platforms, payments, messaging bots
+       --ship web      Next.js, React, Three.js, Vercel, Firebase
+       --rice linux    Hyprland, Quickshell, Waybar, way too many dotfiles
+       --make games    Unity, Godot, Roblox (Rojo + Wally)
+
+BUGS
+       Cannot stop opening new side projects. Will not fix.
+
+SEE ALSO
+       lain(7), wired(5), https://ferxas.is-a.dev
+```
+
+</details>
+
+<a id="arsenal"></a>
+<img width="100%" alt="Layer 02: arsenal" src="assets/layer-02.svg" />
+
+<div align="center">
+
+<code>[ 01 // LANGUAGES ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,kotlin,cs,go,rust,php,lua,dart,cpp,c,bash,powershell,html,css,sass,matlab,md&perline=10" alt="languages" />
+
+<br/><br/><code>[ 02 // FRONTEND ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,vue,svelte,astro,vite,webpack,redux,tailwind,bootstrap,materialui,threejs,jquery&perline=14" alt="frontend" />
+
+<br/><br/><code>[ 03 // BACKEND ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,bun,deno,spring,dotnet,laravel,flask,django,fastapi,graphql,prisma,sequelize&perline=14" alt="backend" />
+
+<br/><br/><code>[ 04 // MOBILE · DESKTOP ]</code> &nbsp; <code>[ 05 // AI · VISION ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=flutter,androidstudio,electron,tauri,tensorflow,pytorch,sklearn,opencv,anaconda&perline=9" alt="mobile, desktop and ai" />
+
+<br/><br/><code>[ 06 // DATA · CLOUD ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,sqlite,firebase,supabase,aws,azure,gcp,cloudflare,vercel,netlify,heroku&perline=14" alt="data and cloud" />
+
+<br/><br/><code>[ 07 // INFRA · DEVOPS ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,githubactions,grafana,prometheus,rabbitmq,linux,arch,ubuntu,debian,kali,mint,windows&perline=14" alt="infra and devops" />
+
+<br/><br/><code>[ 08 // TOOLS ]</code> &nbsp; <code>[ 09 // GAMES · 3D ]</code><br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vim,neovim,vscode,idea,visualstudio,postman,figma,obsidian,notion,unity,unreal,godot,blender,wasm&perline=17" alt="tools and games" />
+
+<br/><br/><code>[ 10 // UNLISTED SIGNALS ]</code><br/><br/>
+<img src="https://img.shields.io/badge/Roblox_·_Luau-000000?style=for-the-badge&logo=roblox&logoColor=white" />
+<img src="https://img.shields.io/badge/Rojo_+_Wally-000000?style=for-the-badge&logo=lua&logoColor=ff1f3d" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=00f0ff" />
+<img src="https://img.shields.io/badge/Hyprland-000000?style=for-the-badge&logo=hyprland&logoColor=58E1FF" />
+<img src="https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/Ionic-000000?style=for-the-badge&logo=ionic&logoColor=3880FF" />
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/Q%23_·_Quantum-000000?style=for-the-badge&logo=dotnet&logoColor=9d4edd" />
+<img src="https://img.shields.io/badge/Insomnia-000000?style=for-the-badge&logo=insomnia&logoColor=5849BE" />
+
+</div>
+
+<br/>
+
+<a id="projects"></a>
+<img width="100%" alt="Layer 03: projects" src="assets/layer-03.svg" />
+
+<div align="center"><sub>every card is clickable · <b>ONLINE</b> = live right now · <b>PUBLIC</b> = open source</sub></div>
+<br/>
+
+<table>
+<tr>
+<td width="50%"><a href="https://nommosystems.es"><img src="assets/cards/nommo.svg" width="100%" alt="Nommo Systems: multi-tenant SaaS for businesses" /></a></td>
+<td width="50%"><a href="https://portfolio-w98-inner-site.vercel.app"><img src="assets/cards/ferxas-os.svg" width="100%" alt="Ferxas-OS: portfolio as a Windows 98 desktop" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://ferxas.is-a.dev"><img src="assets/cards/portfolio-3d.svg" width="100%" alt="3D portfolio built with Three.js" /></a></td>
+<td width="50%"><a href="https://brainstormsa.com"><img src="assets/cards/brainstorm.svg" width="100%" alt="Brainstorm S.A.: B2B logistics platform" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://podercosteno.vercel.app"><img src="assets/cards/poder-costeno.svg" width="100%" alt="Poder Costeño: regional multimedia platform" /></a></td>
+<td width="50%"><a href="https://github.com/Ferxas/unit-3"><img src="assets/cards/unit-3.svg" width="100%" alt="unit-3: Hyprland rice with a NieR:Automata aesthetic" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Ferxas/minecraft-docker-server"><img src="assets/cards/mc-server.svg" width="100%" alt="Minecraft Docker server" /></a></td>
+<td width="50%"><a href="https://github.com/Ferxas/RokitRojoTemplateProject"><img src="assets/cards/roblox.svg" width="100%" alt="Rokit + Rojo + Wally Roblox template" /></a></td>
+</tr>
+</table>
+
+<details>
+<summary><code>🔒 /classified — 4 files</code> &nbsp;<sub>(click to decrypt · private repos, no source available)</sub></summary>
+<br/>
+<table>
+<tr>
+<td width="50%"><img src="assets/cards/d1-game.svg" width="100%" alt="D1 Game: retro PS1-style game set in Montería, built in Unity" /></td>
+<td width="50%"><img src="assets/cards/gameport.svg" width="100%" alt="3DS game port: city-exploring RPG in Godot" /></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/cards/realestate.svg" width="100%" alt="Real Estate Copilot: Tauri desktop app" /></td>
+<td width="50%"><img src="assets/cards/voice-ai.svg" width="100%" alt="Voice Order AI: speech ordering pipeline" /></td>
+</tr>
+</table>
+</details>
+
+<a id="play"></a>
+<img width="100%" alt="Layer 04: play" src="assets/layer-04.svg" />
+
+<div align="center"><sub>this is a real game. click a cell → submit the issue → the Wired answers and this board updates for everyone.</sub></div>
+
+<!--TTT:START-->
+<div align="center">
+
+<sub>GAME #1</sub><br/>
+<table align="center"><tr><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-1.svg" width="96" alt="play 1"/></a></td><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-2.svg" width="96" alt="play 2"/></a></td><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-3.svg" width="96" alt="play 3"/></a></td></tr><tr><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C4&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-4.svg" width="96" alt="play 4"/></a></td><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C5&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-5.svg" width="96" alt="play 5"/></a></td><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C6&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-6.svg" width="96" alt="play 6"/></a></td></tr><tr><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C7&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-7.svg" width="96" alt="play 7"/></a></td><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C8&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-8.svg" width="96" alt="play 8"/></a></td><td><a href="https://github.com/Ferxas/ferxas/issues/new?title=ttt%7Cmove%7C9&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+The+Wired+will+answer+in+about+a+minute+and+update+the+board."><img src="assets/ttt/empty-9.svg" width="96" alt="play 9"/></a></td></tr></table>
+
+your move, human. you are <b>✕</b>, the Wired is <b>◯</b>. click an empty cell.
+
+<sub>humans <b>0</b> · the Wired <b>0</b> · draws <b>0</b></sub><br/>
+<sub>last moves: nobody yet. be the first node.</sub>
+
+</div>
+<!--TTT:END-->
+
+<a id="stats"></a>
+<img width="100%" alt="Layer 05: stats" src="assets/layer-05.svg" />
+
+<div align="center">
+
+<img width="100%" alt="profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ferxas&theme=radical" />
+
+<img height="170" alt="stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ferxas&theme=radical" />
+<img height="170" alt="streak" src="https://streak-stats.demolab.com/?user=Ferxas&theme=radical&hide_border=true&background=141321&ring=ff1f3d&fire=ff1f3d&currStreakLabel=00f0ff" />
+
+<img height="170" alt="repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ferxas&theme=radical" />
+<img height="170" alt="most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ferxas&theme=radical" />
+
+<br/><br/>
+
+<img width="100%" alt="3D contributions" src="profile-3d-contrib/profile-night-rainbow.svg" />
+
+</div>
+
+<img width="100%" alt="Layer 06: snake" src="assets/layer-06.svg" />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ferxas/ferxas/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ferxas/ferxas/output/github-snake.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Ferxas/ferxas/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+<a id="signals"></a>
+<img width="100%" alt="Layer 07: signals" src="assets/layer-07.svg" />
+
+<div align="center"><sub>leave your mark. press the button, submit the issue, and your avatar joins the network.</sub></div>
+
+<!--SIGNALS:START-->
+<div align="center">
+
+<a href="https://github.com/Ferxas/ferxas/issues/new?title=signal%7Cconnect&body=Press+%2A%2ASubmit+new+issue%2A%2A+to+send+your+signal.+Your+avatar+will+appear+on+the+profile."><img src="https://img.shields.io/badge/📡_SEND_A_SIGNAL-00f0ff?style=for-the-badge&labelColor=000000" alt="send a signal"/></a>
+
+<sub>no signals yet. the wired is quiet.</sub>
+
+<sub>0 nodes have connected so far</sub>
+
+</div>
+<!--SIGNALS:END-->
+
+<br/>
+
+<img width="100%" alt="Close the world, open the next. Connection lost." src="assets/footer.svg" />
+
+<details>
+<summary><sub>⚠ do not open</sub></summary>
+<br/>
+<div align="center">
+
+<img src="https://media.tenor.com/nsPBw7uTuIcAAAAj/lain.gif" width="140" alt="lain" />
+
+<code>you opened it anyway.</code><br/>
+<code>no matter where you go, everyone's connected.</code><br/>
+<code>this node has logged your visit. see you in the wired.</code>
+
+</div>
+</details>

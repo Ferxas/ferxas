@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+<defs><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.35"/></pattern></defs>
+<rect width="120" height="120" rx="8" fill="#07020c"/>
+<g stroke="#00f0ff" stroke-width="10" stroke-linecap="round">
+<line x1="32" y1="32" x2="88" y2="88"/><line x1="88" y1="32" x2="32" y2="88"/>
+<animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="2.5s" repeatCount="indefinite" values="0 0;0 0;0 0;-3 0;2 0;0 0"/></g>
+<rect width="120" height="120" rx="8" fill="url(#s)"/>
+<rect x="1" y="1" width="118" height="118" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.7"/>
+</svg>

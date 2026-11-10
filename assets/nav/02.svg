@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 44" width="150" height="44" role="img" aria-label="Layer 02 ARSENAL">
+<rect width="150" height="44" rx="4" fill="#000"/>
+<rect width="150" height="44" rx="4" fill="#ff1f3d" opacity="0"><animate attributeName="opacity" values="0;0;0.25;0;0" dur="4.9s" begin="2.7s" repeatCount="indefinite"/></rect>
+<text x="12" y="27" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="12" fill="#ff1f3d">02</text>
+<text x="36" y="28" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#f2eefc" letter-spacing="2">ARSENAL</text>
+<rect x="1" y="1" width="148" height="42" rx="4" fill="none" stroke="#00f0ff" stroke-opacity="0.6"/>
+</svg>
