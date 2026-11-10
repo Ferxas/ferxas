@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""The Wired: interactive bits of the Ferxas profile README.
+"""Interactive bits of the Ferxas profile README (tic-tac-toe + guestbook).
 
 Modes
   issue  -> handles an opened issue (tic-tac-toe moves, guestbook signals).
             Reads ISSUE_TITLE and ISSUE_USER from the environment, never from argv,
             and only acts on titles that match a strict pattern.
-  daily  -> rotates the "transmission of the day".
+  daily  -> re-renders the interactive blocks.
 
 Writes the reply for the issue to $REPLY_FILE (if set) and prints ACTION=<handled|ignored>.
 Only GitHub usernames (validated) and fixed strings ever reach the README.
 """
-import datetime as dt
 import json
 import os
 import random
@@ -25,28 +24,6 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "Ferxas/ferxas")
 USER_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$")
 LINES = [(0, 1, 2), (3, 4, 5), (6, 7, 8), (0, 3, 6), (1, 4, 7), (2, 5, 8), (0, 4, 8), (2, 4, 6)]
 
-TRANSMISSIONS = [
-    "you are not alone in the wired. someone is always reading.",
-    "every commit is a memory the network refuses to forget.",
-    "the boundary between the screen and the room is thinner tonight.",
-    "close the world, open the next.",
-    "if nobody remembers you, did you ever really exist?",
-    "the wires hum louder when you stop listening.",
-    "a process without a parent keeps running anyway.",
-    "the network does not sleep. neither does this node.",
-    "your packets were received. your silence was too.",
-    "present day. present time. still compiling.",
-    "there is no off switch. there is only another layer.",
-    "the signal is weak but the connection is real.",
-    "rewrite the protocol, not yourself.",
-    "everything is connected. that is the problem and the answer.",
-    "this transmission will self-update at midnight UTC.",
-    "uptime is a kind of faith.",
-    "the cursor blinks because it is waiting for you.",
-    "we are all just nodes pretending to be people.",
-    "the wired remembers the bugs you forgot.",
-    "log off if you can. most of us can't.",
-]
 
 
 def load_state():
@@ -103,7 +80,7 @@ def wired_move(b, rng):
     free = [i for i in range(9) if not b[i]]
     if not free:
         return None
-    # The Wired is strong but not perfect: 1 in 4 moves is pure noise.
+    # The bot is strong but not perfect: 1 in 4 moves is random.
     if rng.random() < 0.25:
         return rng.choice(free)
     return minimax(b[:], "O")[1]
@@ -129,56 +106,46 @@ def render_game(s):
             elif w:
                 cells.append(f'<td><img src="assets/ttt/empty-{i + 1}.svg" width="96" alt="{i + 1}"/></td>')
             else:
-                link = issue_link(f"ttt|move|{i + 1}", "Just press **Submit new issue**. The Wired will answer in about a minute and update the board.")
+                link = issue_link(f"ttt|move|{i + 1}", "Press **Submit new issue**. The bot answers in about a minute and the board on the profile updates.")
                 cells.append(f'<td><a href="{link}"><img src="assets/ttt/empty-{i + 1}.svg" width="96" alt="play {i + 1}"/></a></td>')
         rows.append("<tr>" + "".join(cells) + "</tr>")
     if w == "X":
-        status = "<b>HUMAN WINS.</b> the Wired is rebooting in shame."
+        status = "<b>you won.</b> the bot lost this one."
     elif w == "O":
-        status = "<b>THE WIRED WINS.</b> resistance was statistically unlikely."
+        status = "<b>the bot won.</b> start a new game and try again."
     elif w == "draw":
-        status = "<b>DRAW.</b> nobody escapes, nobody wins."
+        status = "<b>draw.</b>"
     else:
-        status = "your move, human. you are <b>✕</b>, the Wired is <b>◯</b>. click an empty cell."
+        status = "your turn. you are <b>✕</b>, the bot is <b>◯</b>. click an empty cell."
     new_game = ""
     if w:
         new_game = f'<br/><br/><a href="{issue_link("ttt|new", "Press **Submit new issue** to start a new game.")}"><img src="https://img.shields.io/badge/▶_NEW_GAME-ff1f3d?style=for-the-badge&labelColor=000000" alt="new game"/></a>'
     st = s["stats"]
-    last = " · ".join(f'<a href="https://github.com/{m["user"]}">@{m["user"]}</a> → {m["cell"]}' for m in s["last_moves"][:5]) or "nobody yet. be the first node."
+    last = " · ".join(f'<a href="https://github.com/{m["user"]}">@{m["user"]}</a> → {m["cell"]}' for m in s["last_moves"][:5]) or "nobody yet. be the first."
     return (
         f'<div align="center">\n\n<sub>GAME #{s["game"]}</sub><br/>\n'
         f'<table align="center">{"".join(rows)}</table>\n\n{status}{new_game}\n\n'
-        f'<sub>humans <b>{st["humans"]}</b> · the Wired <b>{st["wired"]}</b> · draws <b>{st["draws"]}</b></sub><br/>\n'
+        f'<sub>players <b>{st["humans"]}</b> · bot <b>{st["wired"]}</b> · draws <b>{st["draws"]}</b></sub><br/>\n'
         f"<sub>last moves: {last}</sub>\n\n</div>"
     )
 
 
 def render_signals(s):
     sig = s["signals"][:12]
-    link = issue_link("signal|connect", "Press **Submit new issue** to send your signal. Your avatar will appear on the profile.")
-    btn = f'<a href="{link}"><img src="https://img.shields.io/badge/📡_SEND_A_SIGNAL-00f0ff?style=for-the-badge&labelColor=000000" alt="send a signal"/></a>'
+    link = issue_link("signal|connect", "Press **Submit new issue** to sign the guestbook. Your avatar will show up on the profile.")
+    btn = f'<a href="{link}"><img src="https://img.shields.io/badge/✍_SIGN_THE_GUESTBOOK-00f0ff?style=for-the-badge&labelColor=000000" alt="sign the guestbook"/></a>'
     if sig:
         faces = " ".join(
             f'<a href="https://github.com/{u}"><img src="https://github.com/{u}.png?size=80" width="48" height="48" alt="@{u}" title="@{u}"/></a>'
             for u in sig
         )
     else:
-        faces = "<sub>no signals yet. the wired is quiet.</sub>"
+        faces = "<sub>nobody has signed yet.</sub>"
     return (
         f'<div align="center">\n\n{btn}\n\n{faces}\n\n'
-        f'<sub>{s["signal_total"]} nodes have connected so far</sub>\n\n</div>'
+        f'<sub>{s["signal_total"]} people have signed so far</sub>\n\n</div>'
     )
 
-
-def render_transmission():
-    today = dt.datetime.now(dt.timezone.utc).date()
-    idx = today.toordinal() % len(TRANSMISSIONS)
-    no = today.toordinal() - dt.date(1998, 7, 6).toordinal()
-    text = TRANSMISSIONS[idx]
-    return (
-        f'<div align="center">\n\n<code>📻 TRANSMISSION #{no} · {today.isoformat()}</code>\n\n'
-        f"<b><i>“{text}”</i></b>\n\n<sub>a new transmission arrives every day at 00:00 UTC</sub>\n\n</div>"
-    )
 
 
 def replace_block(text, tag, content):
@@ -193,7 +160,6 @@ def write_readme(s):
         text = f.read()
     text = replace_block(text, "TTT", render_game(s))
     text = replace_block(text, "SIGNALS", render_signals(s))
-    text = replace_block(text, "TRANSMISSION", render_transmission())
     with open(README, "w", encoding="utf-8") as f:
         f.write(text)
 
@@ -236,15 +202,15 @@ def handle_issue(s):
         s["turn_count"] += 1
         if w == "X":
             s["stats"]["humans"] += 1
-            msg = f"✕ on cell {i + 1}. **You beat the Wired.** Glitch in the matrix logged."
+            msg = f"✕ on cell {i + 1}. **You won.**"
         elif w == "O":
             s["stats"]["wired"] += 1
-            msg = f"✕ on cell {i + 1}. ◯ answered on cell {wired_cell + 1}. **The Wired wins.**"
+            msg = f"✕ on cell {i + 1}. ◯ on cell {wired_cell + 1}. **The bot won.**"
         elif w == "draw":
             s["stats"]["draws"] += 1
-            msg = f"✕ on cell {i + 1}. **Draw.** Everyone is connected, nobody wins."
+            msg = f"✕ on cell {i + 1}. **Draw.**"
         else:
-            msg = f"✕ on cell {i + 1}. ◯ answered on cell {wired_cell + 1}. Your move."
+            msg = f"✕ on cell {i + 1}. ◯ on cell {wired_cell + 1}. Your turn."
         reply(f"{msg}\n\nSee the board on the [profile]({profile}). Thanks for playing, @{user}.")
         return "handled"
 
@@ -265,7 +231,7 @@ def handle_issue(s):
             s["signal_total"] += 1
         s["signals"].insert(0, user)
         s["signals"] = s["signals"][:30]
-        reply(f"Signal received, @{user}. Your node now appears on the [profile]({profile}). Welcome to the Wired.")
+        reply(f"Thanks for signing, @{user}! Your avatar is now on the [profile]({profile}).")
         return "handled"
     return "ignored"
 

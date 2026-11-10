@@ -1,10 +1,10 @@
-name: The Wired
+name: Profile interactions
 
 on:
   issues:
     types: [opened]
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -12,7 +12,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: the-wired
+  group: profile-interactions
   cancel-in-progress: false
 
 jobs:
@@ -41,11 +41,11 @@ jobs:
         env:
           ISSUE_USER: ${{ github.event.issue.user.login }}
         run: |
-          git config user.name "the-wired[bot]"
+          git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add README.md .github/wired/state.json
           if git diff --cached --quiet; then exit 0; fi
-          if [ -n "$ISSUE_USER" ]; then git commit -m "wired: signal from @$ISSUE_USER"; else git commit -m "wired: daily transmission"; fi
+          if [ -n "$ISSUE_USER" ]; then git commit -m "Update board and guestbook (@$ISSUE_USER)"; else git commit -m "Refresh interactive blocks"; fi
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 3; done
 
       - name: Reply and close

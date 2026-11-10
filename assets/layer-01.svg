@@ -12,7 +12,7 @@
 </defs>
 <rect width="1000" height="110" fill="#000" opacity="0.0"/>
 <text x="990" y="96" font-family="serif" font-size="88" fill="#ff1f3d" opacity="0.13" text-anchor="end">誰</text>
-<text x="6" y="28" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#ff1f3d" letter-spacing="4">LAYER:01</text>
+<text x="6" y="28" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" fill="#ff1f3d" letter-spacing="4">01 /</text>
 <rect x="110" y="21" width="0" height="2" fill="url(#l01fade)">
   <animate attributeName="width" values="0;880;880" keyTimes="0;0.25;1" dur="6s" repeatCount="indefinite"/>
 </rect>
@@ -42,7 +42,7 @@
       </text>
     </g>
   </g>
-<text x="988" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#00f0ff" text-anchor="end" opacity="0.85">&gt; whoami<tspan fill="#39ff88">▌<animate attributeName="opacity" values="1;0" dur="1s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>
+<text x="988" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="16" fill="#00f0ff" text-anchor="end" opacity="0.85">$ whoami<tspan fill="#39ff88">▌<animate attributeName="opacity" values="1;0" dur="1s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>
 <rect x="0" y="94" width="1000" height="1" fill="#f2eefc" opacity="0.15"/>
 <rect x="0" y="93" width="60" height="3" fill="#00f0ff">
   <animate attributeName="x" values="-60;1000" dur="4.2s" repeatCount="indefinite"/>
